@@ -1,0 +1,55 @@
+[00:00:03.270] Server  LOG     ✓ Ready in 2.3s
+[00:00:09.928] Server  LOG     ○ Compiling / ...
+[00:00:12.238] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:12.532] Browser WARN    Please ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly.
+[00:03:08.744] Server  LOG     ✓ Compiled in 878ms
+[00:03:43.581] Server  LOG     ✓ Compiled in 86ms
+[00:03:47.169] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:50.328] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:50.494] Browser WARN    Please ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly.
+[00:04:05.122] Server  LOG     ✓ Compiled in 122ms
+[00:05:19.614] Server  LOG     ✓ Compiled in 99ms
+[00:06:26.950] Server  LOG     ✓ Compiled in 155ms
+[00:06:48.992] Server  LOG     ✓ Compiled in 47ms
+[00:07:11.253] Server  LOG     ✓ Compiled in 101ms
+[00:07:55.610] Server  LOG     ✓ Compiled in 71ms
+[00:07:55.783] Browser ERROR   In HTML, %s cannot be a descendant of <%s>.
+This will cause a hydration error.%s <a> a 
+
+  ...
+    <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<SegmentViewNode>} forbidden={undefined} ...>
+      <RedirectBoundary>
+        <RedirectErrorBoundary router={{...}}>
+          <InnerLayoutRouter url="/" tree={[...]} params={{}} cacheNode={{rsc:<Fragment>, ...}} segmentPath={[...]} ...>
+            <SegmentViewNode type="page" pagePath="page.tsx">
+              <SegmentTrieNode>
+              <Home>
+                <main className="bg-[#05050...">
+                  <Navbar>
+                  <SocialDock>
+                  <Experience>
+                  <Projects>
+                    <section className="relative z...">
+                      <div className="max-w-7xl ...">
+                        <h2>
+                        <div className="grid grid-...">
+                          <ProjectCard project={{title:"Ful...", ...}}>
+                            <div onMouseMove={function handleMouseMove} className="group rela...">
+                              <motion.div>
+                              <div>
+                              <div className="relative z...">
+                                <div>
+>                               <a>
+>                                 <a
+>                                   href="https://senseai-three.vercel.app/"
+>                                   className="text-lg text-white/70 font-light leading-relaxed max-w-sm"
+>                                 >
+                                ...
+                              ...
+                          ...
+            ...
+          ...
+
+[00:08:12.556] Server  LOG     ✓ Compiled in 78ms
+[00:08:25.762] Server  LOG     ✓ Compiled in 53ms
+[00:08:34.860] Server  LOG     ✓ Compiled in 48ms
